@@ -64,6 +64,7 @@ SETUP_AR.md          التثبيت خطوة بخطوة للمبتدئين
 | [FFmpeg](https://github.com/FFmpeg/FFmpeg) | المحرك الأساسي لكل عمليات الفيديو والصوت | LGPL-2.1+ |
 | [MoviePy](https://github.com/Zulko/moviepy) | مونتاج برمجي ببايثون | MIT |
 | [auto-editor](https://github.com/WyattBlue/auto-editor) | قطع الصمت والأجزاء الميتة تلقائياً | Unlicense |
+| [YouTube agent skill](docs/tool-catalog.md) | مهارات Claude للسكريبت والعناوين والصور المصغرة وShorts وSEO، لا تعدّل الفيديو | MIT |
 | [pysubs2](https://github.com/tkarabela/pysubs2) | تعديل ملفات الترجمة | MIT |
 
 ---
