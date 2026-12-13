@@ -1,0 +1,23 @@
+# المكتبات الأساسية: خفيفة وتغطي الصوت والنص والفيديو
+# ثبّت بـ: pip install -r requirements.txt
+
+# تفريغ الصوت إلى نص
+faster-whisper>=1.2.0
+
+# فيديو ومونتاج
+moviepy>=2.2.0
+imageio-ffmpeg>=0.6.0
+
+# ترجمة
+pysubs2>=1.9.0
+
+# بحث ونصوص
+trafilatura>=2.4.0
+yt-dlp>=2026.12.12
+
+# صور أساسية
+pillow>=11.0.0
+
+# صوت
+soundfile>=0.13.0
+numpy>=1.26.0
