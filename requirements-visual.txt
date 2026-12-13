@@ -1,0 +1,15 @@
+# مكتبات الصور المتقدمة: أكبر حجماً، تحتاج مساحة ووقت
+# ثبّت بـ: pip install -r requirements-visual.txt
+
+rembg>=2.0.90
+opencv-python>=4.10.0
+kornia>=0.8.0
+
+# توليد الصور من كود بايثون
+diffusers>=0.35.0
+transformers>=4.45.0
+accelerate>=1.0.0
+safetensors>=0.4.0
+
+# ملاحظة: لو عندك كارت شاشة من نوع NVIDIA، ثبّت torch بنسخة CUDA من الموقع الرسمي
+# https://pytorch.org/get-started/locally/
