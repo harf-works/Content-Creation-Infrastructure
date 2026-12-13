@@ -14,6 +14,7 @@
 | trafilatura | https://github.com/adbar/trafilatura | Apache-2.0 | يستخرج النص النظيف من صفحة ويب ويحذف القوائم والإعلانات | جمع بحث من مقالات ومصادر |
 | yt-dlp | https://github.com/yt-dlp/yt-dlp | Unlicense | ينزّل الفيديو أو الصوت أو النص المكتوب من معظم المنصات | أخذ نص فيديو مرجعي للبحث |
 | MarkItDown | https://github.com/microsoft/markitdown | MIT | يحوّل PDF و Word و PowerPoint إلى نص قابل للقراءة | قراءة تقارير ومراجع |
+| YouTube agent skill | https://github.com/Jakeschincariol/youtube-agent-skill | MIT | حزمة مهارات Claude لصياغة السكريبت والعناوين والصور المصغرة وShorts وSEO؛ لا تحتاج مفاتيح API وليست محرر فيديو | تجهيز المحتوى قبل إدخاله إلى مسار الإنتاج |
 
 **التثبيت:**
 ```bash
